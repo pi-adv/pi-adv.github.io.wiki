@@ -1,4 +1,5 @@
-### Welcome to the Road Map. Some are already completed since the project was started but on a different service.
+### Welcome to the Road Map. 
+Some are already completed since the project was started but on a different service.
 
 1. > **-DONE-** Moving to Github 
 2. > **-DONE-** Finish the Hybernova section 
