@@ -3,11 +3,11 @@ Some are already completed since the project was started but on a different serv
 
 1. > **-DONE-** Moving to Github 
 2. > **-DONE-** Finish the Hybernova section 
-3. > **-DONE-** (*finished, but not edited) Finish the Tools section 
-4. > **-DONE-** (*finished, but not edited) Finish Chapter 1 
+3. > **-DONE-** Finish the Tools section 
+4. > **-DONE-** Finish Chapter 1 
 5. > **-DONE-** (*finished, but not edited) Finish Chapter 2
 6. > **-DONE-** (*finished, but not edited) Finish Chapter 3
-7. > **-DONE-** (*finished, but not edited) Finish Chapter 4
+7. > **-DONE-** Finish Chapter 4
 8. > **-DONE-** (*finished, but not edited) Finish Chapter 5
 
 ***
